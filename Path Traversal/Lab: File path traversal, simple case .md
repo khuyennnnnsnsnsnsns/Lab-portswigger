@@ -14,4 +14,12 @@ thử chèn vào ../../../etc/passwd vào các đoạn
 
 vào burp mở ra thì chúng ta đã thấy data cần tìm. 
 
-Vậy ý nghĩa là cách khắc phục của lỗ hổng path traversal này là gì: 
+Vậy ý nghĩa là cách khắc phục của lỗ hổng path traversal này là gì: Path traversal là lỗ hổng bảo mật cho phép kẻ tấn công thao túm đường dẫn file để truy cập những file không được cho phép . Kẻ tấn công sẽ thường dùng các ../ để di chuyển ngược lên thư mục cha từ đó khai thác các file nhạy cảm 
+
+CÁC CÁCH KHẮC PHỤC KHÔNG ĐỂ LỖI NÀY XẢY RA 
+
+1. Không sử dụng trực tiếp đường dẫn do người dùng nhập -->
+
+<img width="1000" height="426" alt="image" src="https://github.com/user-attachments/assets/5dccba4d-184d-4739-9030-56169bfecd59" />
+
+
