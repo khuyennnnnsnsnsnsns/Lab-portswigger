@@ -1,6 +1,6 @@
 # Lab: User ID controlled by request parameter, with unpredictable user IDs
 
-Bài lab này dựng lại cách tấn công : nó xảy ra khi web cho người dùng truy cập vào dữ liệu tài khoản dựa trên một định danh người dùng 
+Bài lab này dựng lại cách tấn công : nó xảy ra khi web cho người dùng truy cập vào dữ liệu tài khoản dựa trên một định danh người dùng. Bài lab này là dạng leo thang theo chiều ngang là user có thể vào được user khác. 
 
 Đặc điểm này là bài lab có user người dùng rất khó đoán , 
 
