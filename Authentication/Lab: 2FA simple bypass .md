@@ -25,3 +25,8 @@ Thay nội dung ở đây thành /my-account sẽ bypass được qua
 
 Hoàn thành. 
 
+# cách khắc phục 
+
+- Tách biệt hai trạng thái xác thực: Sau khi nhập đúng mật khẩu, session chỉ nên ở trạng thái pending_2fa, chưa được truy cập các trang cần xác thực đầy đủ.
+
+- Kiểm tra 2FA ở phía server: Mọi trang được bảo vệ phải xác minh rằng người dùng đã hoàn tất bước OTP.
