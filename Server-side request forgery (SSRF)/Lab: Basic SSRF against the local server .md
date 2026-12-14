@@ -1,4 +1,4 @@
-# Lab: Basic SSRF against the local server 
+<img width="1302" height="746" alt="image" src="https://github.com/user-attachments/assets/ece22b55-e023-48bc-a9c8-d15db7a7fa87" /># Lab: Basic SSRF against the local server 
 
 sever side request forgery là tấn công giả mạo yêu cầu phía máy chủ đây là cách tấn công khiến máy chủ thực hiện đến một vị trí mà hacker mong muốn. 
 
@@ -32,8 +32,13 @@ Vậy là chúng ta đã truy cập được vào trang admin rồi giờ hãy l
 
 Ở đây chúng ta đã thấy được đường dẫn để xóa user tên là carlos rồi sau đó hãy lấy đường dẫn này và cho nó vào cyberchef mã hóa sau đó sử dụng burp suite để send lại xem. 
 
+
 <img width="1513" height="772" alt="6" src="https://github.com/user-attachments/assets/b075726a-910a-46d1-b702-1ceada256a2b" />
 
 Ok chúng ta đã thực hiện xong bài lab này. 
 
+# Cách khắc phục 
 
+- Allowlist URL: Chỉ cho phép server gửi request đến các hostname và dịch vụ đã được phê duyệt.
+
+- Chặn địa chỉ nội bộ: Từ chối các địa chỉ loopback, private IP và link-local khi chức năng không cần truy cập chúng.
