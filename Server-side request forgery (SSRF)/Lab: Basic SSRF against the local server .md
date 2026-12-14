@@ -1,4 +1,4 @@
-<img width="1302" height="746" alt="image" src="https://github.com/user-attachments/assets/ece22b55-e023-48bc-a9c8-d15db7a7fa87" /># Lab: Basic SSRF against the local server 
+# Lab: Basic SSRF against the local server 
 
 sever side request forgery là tấn công giả mạo yêu cầu phía máy chủ đây là cách tấn công khiến máy chủ thực hiện đến một vị trí mà hacker mong muốn. 
 
