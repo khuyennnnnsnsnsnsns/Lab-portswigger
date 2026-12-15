@@ -22,5 +22,10 @@ Sau khi thử encode url thì encode 2 lần chúng ta sẽ vào được trang 
 
 Vậy chúng ta đã thực hiện được bài lab này rồi. 
 
+# cách phòng tránh lỗi này 
 
+Sử dụng Allowlist thay vì Blacklist
 
+- Blacklist: Chặn những URL hoặc địa chỉ bị nghi ngờ nguy hiểm.
+
+- Allowlist: Chỉ cho phép những máy chủ mà ứng dụng thực sự cần truy cập.
