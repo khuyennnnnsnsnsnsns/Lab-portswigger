@@ -35,8 +35,13 @@ So sánh nhanh các ký tự thường dùng khi test Command Injection
 
 
 Ký tự	Cách hoạt động trong Shell
+
 | (Pipe)	Chạy cả hai lệnh, đẩy output của lệnh 1 sang lệnh 2 (thường thấy output của lệnh 2).
+
 ; (Chấm phẩy)	Chạy lệnh 1 xong rồi chạy tiếp lệnh 2 (chỉ dùng được trên Linux/Unix, không chạy trên CMD Windows).
+
 &	Chạy đồng thời/lần lượt cả hai lệnh bất kể lệnh 1 thành công hay lỗi (chạy tốt trên cả Windows và Linux).
+
 &&	Chỉ chạy lệnh 2 nếu lệnh 1 thành công.
+
 ||	Chỉ chạy lệnh 2 nếu lệnh 1 bị lỗi (đây mới là toán tử "HOẶC" trong CMD/Bash).
