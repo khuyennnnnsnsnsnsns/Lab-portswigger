@@ -12,4 +12,5 @@ Các tệp ảnh sẽ được lưu trữ ở /var/www/images/.....png  --> Vậ
 
 Nếu ứng dụng không có bất kì biện pháp phòng vệ nào thì người dùng có thể tấn công bằng các sửa các đường dẫn thay vì lấy ảnh nó sẽ mở xem các file trong máy . --> ../ hoặc ..\ etc/passwd 
 
+Chúng ta có thể dùng các chuỗi duyệt lồng nhau như ....// hoặc ..../\ chúng sẽ trở thành các chuỗi duyệt đơn giản khi loại bỏ --> chúng ta sử dụng nó khi trang web chặn ../ khi kiểm tra lỗ hổng 
 
